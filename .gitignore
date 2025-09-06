@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+VENVMyFirstRag/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data and Database files (These should not be in the repo)
+arxiv_papers/
+chroma_db/
+chroma/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store

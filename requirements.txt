@@ -1,0 +1,17 @@
+# Core RAG and LLM Framework
+langchain
+langchain-community
+ollama
+
+# For Data Acquisition & Processing
+arxiv
+pymupdf
+unidecode
+
+# For Embeddings & Vector Store
+sentence-transformers
+torch
+chromadb
+
+# For the User Interface (Phase 4)
+streamlit
